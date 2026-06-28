@@ -9,6 +9,7 @@
     "build": "tsc -b && vite build",
     "preview": "vite preview",
     "typecheck": "tsc -b --noEmit",
+    "verify": "npx --yes tsx scripts/verify-engines.ts",
     "vercel-dev": "vercel dev"
   },
   "dependencies": {

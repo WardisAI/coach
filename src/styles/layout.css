@@ -1,0 +1,27 @@
+/* App-level footer — the rest of the layout lives in global.css (.coach-layout). */
+
+.coach-footer {
+  max-width: 1280px;
+  width: 100%;
+  margin: 0 auto;
+  padding: clamp(20px, 3vw, 36px) clamp(1.1rem, 3vw, 2.6rem) clamp(28px, 4vw, 48px);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 22px;
+  align-items: baseline;
+  justify-content: space-between;
+  color: var(--faint, rgba(26, 26, 26, 0.52));
+  font-family: var(--font-mono, "JetBrains Mono", monospace);
+  font-size: 11px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  border-top: 1px solid var(--line-strong, rgba(0, 0, 0, 0.12));
+}
+
+.coach-footer a {
+  color: var(--coral, #e8614d);
+  text-decoration: none;
+}
+.coach-footer a:hover {
+  text-decoration: underline;
+}
