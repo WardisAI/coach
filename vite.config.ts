@@ -21,8 +21,8 @@ function coachApiDevPlugin(env: Record<string, string>): Plugin {
           const chunks: Buffer[] = [];
           for await (const chunk of req) chunks.push(chunk as Buffer);
           const body = chunks.length ? JSON.parse(Buffer.concat(chunks).toString("utf8")) : {};
-          // Imported lazily so edits to the core hot-reload during dev.
-          const { runCoach } = await server.ssrLoadModule("/api/_coach-core.ts");
+          // Imported lazily so edits to the function hot-reload during dev.
+          const { runCoach } = await server.ssrLoadModule("/api/coach.ts");
           const result = await runCoach(body, { ...process.env, ...env });
           res.setHeader("Content-Type", "application/json");
           res.end(JSON.stringify(result));
